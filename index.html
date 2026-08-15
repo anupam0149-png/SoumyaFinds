@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SoumyaFinds | Accessories & Custom Designs</title>
+    <meta
+      name="description"
+      content="SoumyaFinds offers curated accessories and custom-crafted designs for every personal style."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <div class="promo-strip">Free delivery on orders above ₹999 • Rakhi gifting special live now</div>
+        <nav class="nav container amazon-header">
+          <div class="brand" aria-label="SoumyaFinds home">
+            <span class="brand-mark">S</span>
+            <span>SoumyaFinds</span>
+          </div>
+
+          <div class="search-box">
+            <input id="searchInput" type="text" placeholder="Search accessories, gifts, watches, bags..." aria-label="Search products" />
+            <button type="button">Search</button>
+          </div>
+
+          <div class="nav-links amazon-links">
+            <a href="#categories">Categories</a>
+            <a href="#shop">Deals</a>
+            <a href="#custom">Custom</a>
+            <a href="#reviews">Reviews</a>
+          </div>
+
+          <div class="nav-actions">
+            <button class="cart-button" id="cartToggle" type="button" aria-controls="cartDrawer" aria-expanded="false">
+              <span class="cart-badge"><span id="cartCount">0</span></span>
+              <span class="cart-label">Cart</span>
+            </button>
+            <a class="button button-primary" href="#contact">Shop now</a>
+          </div>
+        </nav>
+        <div class="menu-bar">
+          <div class="container menu-inner">
+            <div class="menu-dropdown">
+              <span class="menu-trigger">All</span>
+              <div class="dropdown-menu hidden">
+                <a href="#">New Arrivals</a>
+                <a href="#">Best Sellers</a>
+                <a href="#">Sale Items</a>
+                <a href="#">Limited Stock</a>
+              </div>
+            </div>
+            <div class="menu-dropdown">
+              <span class="menu-trigger">Women</span>
+              <div class="dropdown-menu hidden">
+                <a href="#">Jewelry</a>
+                <a href="#">Bags & Totes</a>
+                <a href="#">Scarves & Wraps</a>
+                <a href="#">Statement Pieces</a>
+              </div>
+            </div>
+            <div class="menu-dropdown">
+              <span class="menu-trigger">Men</span>
+              <div class="dropdown-menu hidden">
+                <a href="#">Watches</a>
+                <a href="#">Wallets</a>
+                <a href="#">Accessories</a>
+                <a href="#">Travel Gear</a>
+              </div>
+            </div>
+            <div class="menu-dropdown">
+              <span class="menu-trigger">Unisex</span>
+              <div class="dropdown-menu hidden">
+                <a href="#">Gift Sets</a>
+                <a href="#">Minimalist Pieces</a>
+                <a href="#">Tech Accessories</a>
+                <a href="#">Everyday Essentials</a>
+              </div>
+            </div>
+            <div class="menu-dropdown">
+              <span class="menu-trigger">Jewelry</span>
+              <div class="dropdown-menu hidden">
+                <a href="#">Rings</a>
+                <a href="#">Bracelets</a>
+                <a href="#">Earrings</a>
+                <a href="#">Necklaces</a>
+              </div>
+            </div>
+            <div class="menu-dropdown">
+              <span class="menu-trigger">Bags</span>
+              <div class="dropdown-menu hidden">
+                <a href="#">Totes</a>
+                <a href="#">Crossbody</a>
+                <a href="#">Clutches</a>
+                <a href="#">Travel Bags</a>
+              </div>
+            </div>
+            <div class="menu-dropdown">
+              <span class="menu-trigger">Watches</span>
+              <div class="dropdown-menu hidden">
+                <a href="#">Analog</a>
+                <a href="#">Minimalist</a>
+                <a href="#">Designer</a>
+                <a href="#">Smart Watches</a>
+              </div>
+            </div>
+            <div class="menu-dropdown">
+              <span class="menu-trigger">Gift Sets</span>
+              <div class="dropdown-menu hidden">
+                <a href="#">Rakhi Combos</a>
+                <a href="#">Anniversary Gifts</a>
+                <a href="#">Birthday Bundles</a>
+                <a href="#">Festival Picks</a>
+              </div>
+            </div>
+            <div class="menu-dropdown">
+              <span class="menu-trigger">Custom</span>
+              <div class="dropdown-menu hidden">
+                <a href="#">Build Your Own</a>
+                <a href="#">Personalized Gifts</a>
+                <a href="#">Design Studio</a>
+                <a href="#">Bespoke Services</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero container">
+          <div class="hero-copy">
+            <span class="eyebrow">Curated for your everyday glow</span>
+            <h1>Find the best. Wear what feels yours.</h1>
+            <p>
+              Discover elevated accessories for every mood, moment, and outfit —
+              from statement pieces to custom-made designs crafted with care.
+            </p>
+
+            <div class="cta-row">
+              <a class="button button-primary" href="#shop">Explore collection</a>
+              <a class="button button-secondary" href="#custom">Custom orders</a>
+            </div>
+
+            <div class="hero-metrics">
+              <div>
+                <strong>500+</strong>
+                <span>curated pieces</span>
+              </div>
+              <div>
+                <strong>4.9/5</strong>
+                <span>happy shoppers</span>
+              </div>
+              <div>
+                <strong>Made to order</strong>
+                <span>bespoke pieces</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Accessory display">
+            <div class="showcase-card">
+              <div class="badge">New arrival</div>
+              <div class="product-visual product-visual-main">
+                <div class="mini-shape bag"></div>
+                <div class="mini-shape charm"></div>
+                <div class="mini-shape ring"></div>
+              </div>
+              <div class="product-details">
+                <div>
+                  <p>Signature edit</p>
+                  <h3>Golden Charm Set</h3>
+                </div>
+                <span class="price-tag">₹2,499</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="brands-strip container" aria-label="Brand highlights">
+          <span>Jewelry</span>
+          <span>Bags</span>
+          <span>Scarves</span>
+          <span>Watches</span>
+          <span>Custom Design</span>
+        </section>
+
+        <section class="amazon-hero container">
+          <div class="deal-panel">
+            <span class="eyebrow">Today’s deals</span>
+            <h2>Prime-style savings on gifting essentials.</h2>
+            <p>Save up to 50% on curated accessories, premium bundles, and Rakhi ready-to-gift picks.</p>
+            <div class="deal-badges">
+              <span>Free shipping</span>
+              <span>Prime-like perks</span>
+              <span>New arrivals</span>
+            </div>
+          </div>
+          <div class="deal-showcase">
+            <div class="deal-box large">
+              <span class="deal-tag">Up to 45% off</span>
+              <h3>Rakhi Gift Combo</h3>
+              <p>Bracelet + scarf + gift wrap</p>
+            </div>
+            <div class="deal-box small">
+              <span class="deal-tag">Fast delivery</span>
+              <h3>Limited stock</h3>
+              <p>Best-selling pieces</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="catalog container">
+          <div class="catalog-header">
+            <div>
+              <span class="eyebrow">Shop by category</span>
+              <h2>Discover your perfect accessory match.</h2>
+            </div>
+            <div class="toolbar">
+              <label for="sortSelect">Sort by</label>
+              <select id="sortSelect">
+                <option value="featured">Featured</option>
+                <option value="low-high">Price: Low to High</option>
+                <option value="high-low">Price: High to Low</option>
+                <option value="rating">Customer rating</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="catalog-tabs">
+            <button class="filter-tab active" type="button" data-filter="all">All</button>
+            <button class="filter-tab" type="button" data-filter="women">Women</button>
+            <button class="filter-tab" type="button" data-filter="men">Men</button>
+            <button class="filter-tab" type="button" data-filter="unisex">Unisex</button>
+            <button class="filter-tab" type="button" data-filter="gift">Gift sets</button>
+          </div>
+
+          <div class="catalog-grid" id="catalogGrid"></div>
+        </section>
+
+        <section id="categories" class="category-section container">
+          <div class="section-heading">
+            <span class="eyebrow">Shop by gender</span>
+            <h2>Accessories tailored for her, him, and everyone.</h2>
+          </div>
+
+          <div class="category-grid">
+            <article class="category-card">
+              <div class="category-icon">♀</div>
+              <h3>Women</h3>
+              <p>Elegant jewelry, soft scarves, premium handbags, and statement accessories for everyday glow.</p>
+            </article>
+            <article class="category-card">
+              <div class="category-icon">♂</div>
+              <h3>Men</h3>
+              <p>Minimal watches, sleek wallets, refined travel pieces, and subtle luxury everyday essentials.</p>
+            </article>
+            <article class="category-card">
+              <div class="category-icon">✦</div>
+              <h3>Unisex</h3>
+              <p>Modern gifting pieces and versatile accessories that work beautifully across styles and occasions.</p>
+            </article>
+            <article class="category-card">
+              <div class="category-icon">⌁</div>
+              <h3>Custom</h3>
+              <p>Personalized pieces designed around your story, preferences, and special moments.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="luxury-cta container">
+          <div class="luxury-panel">
+            <div class="luxury-copy">
+              <span class="eyebrow">Luxury gifting edit</span>
+              <h2>Build a complete look with premium bundles and personal touches.</h2>
+              <p>Thoughtful combinations for festive gifting, daily elegance, and signature self-expression.</p>
+              <div class="cta-row">
+                <a class="button button-primary" href="#contact">Create a bundle</a>
+                <a class="button button-secondary" href="#reviews">See customer love</a>
+              </div>
+            </div>
+            <div class="luxury-cards">
+              <div class="mini-bundle">
+                <span class="mini-badge">Best seller</span>
+                <h3>Rakhi Glow Set</h3>
+                <p>Bracelet + scarf + premium packaging</p>
+              </div>
+              <div class="mini-bundle accent">
+                <span class="mini-badge">Limited</span>
+                <h3>Her Signature Edit</h3>
+                <p>Bag + ring + soft luxe styling</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="shop" class="featured container">
+          <div class="section-heading split-head">
+            <div>
+              <span class="eyebrow">Best sellers</span>
+              <h2>Handpicked favorites for effortless styling.</h2>
+            </div>
+            <a class="text-link" href="#contact">View all</a>
+          </div>
+
+          <div class="product-slider-wrap">
+            <button class="slider-btn prev" type="button" aria-label="Previous product">‹</button>
+            <div class="product-slider">
+              <article class="product-card">
+                <img
+                  class="product-image"
+                  src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80"
+                  alt="Velvet Charm Tote"
+                />
+                <div class="product-info">
+                  <h3>Velvet Charm Tote</h3>
+                  <div class="meta-row">
+                    <span>Signature bag</span>
+                    <strong>₹3,299</strong>
+                  </div>
+                  <p>Structured elegance with soft texture and roomy comfort for everyday outings.</p>
+                  <button class="add-cart" type="button">Add to cart</button>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <img
+                  class="product-image"
+                  src="https://images.unsplash.com/photo-1577720643272-265b934172e9?auto=format&fit=crop&w=900&q=80"
+                  alt="Moonstone Ring"
+                />
+                <div class="product-info">
+                  <h3>Moonstone Ring</h3>
+                  <div class="meta-row">
+                    <span>Statement jewelry</span>
+                    <strong>₹1,899</strong>
+                  </div>
+                  <p>Minimal but eye-catching, designed to brighten festive and office looks alike.</p>
+                  <button class="add-cart" type="button">Add to cart</button>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <img
+                  class="product-image"
+                  src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80"
+                  alt="Silk Layer Scarf"
+                />
+                <div class="product-info">
+                  <h3>Silk Layer Scarf</h3>
+                  <div class="meta-row">
+                    <span>Soft luxe</span>
+                    <strong>₹1,499</strong>
+                  </div>
+                  <p>Textured silk layering that adds graceful movement and premium warmth.</p>
+                  <button class="add-cart" type="button">Add to cart</button>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <img
+                  class="product-image"
+                  src="https://images.unsplash.com/photo-1619134778292-8635b52de4f7?auto=format&fit=crop&w=900&q=80"
+                  alt="Classic Timepiece"
+                />
+                <div class="product-info">
+                  <h3>Classic Timepiece</h3>
+                  <div class="meta-row">
+                    <span>Minimal watch</span>
+                    <strong>₹4,499</strong>
+                  </div>
+                  <p>Clean design and premium finish for gifting, office wear, and everyday polish.</p>
+                  <button class="add-cart" type="button">Add to cart</button>
+                </div>
+              </article>
+            </div>
+            <button class="slider-btn next" type="button" aria-label="Next product">›</button>
+          </div>
+        </section>
+
+        <section class="video-showcase container">
+          <div class="video-copy">
+            <span class="eyebrow">How SoumyaFinds works</span>
+            <h2>Our business journey, explained in a quick AI-style overview.</h2>
+            <p>
+              We handpick styles, style them for real life, and deliver quality accessories
+              with a personal touch — from custom gifting to everyday essentials.
+            </p>
+          </div>
+          <div class="video-frame">
+            <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=1200&q=80">
+              <source src="https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </section>
+
+        <section class="festival-gallery container" aria-label="Rakhi gifting inspiration">
+          <div class="festival-grid">
+            <div class="festival-card tall">
+              <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1000&q=80" alt="Rakhi festive gift box" />
+            </div>
+            <div class="festival-card">
+              <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80" alt="Elegant Rakhi accessory styling" />
+            </div>
+            <div class="festival-card">
+              <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="Luxury Rakhi gift set" />
+            </div>
+          </div>
+        </section>
+
+        <section class="offer-banner container">
+          <div class="offer-content">
+            <div>
+              <span class="eyebrow">Special Rakhi event</span>
+              <h2>30% off on premium gifting accessories this Rakhi.</h2>
+            </div>
+            <div class="offer-details">
+              <div>
+                <strong>30%</strong>
+                <span>special discount</span>
+              </div>
+              <div>
+                <strong>Free</strong>
+                <span>gift wrap</span>
+              </div>
+              <div>
+                <strong>Limited</strong>
+                <span>festival stock</span>
+              </div>
+            </div>
+            <p>
+              Celebrate the bond with thoughtfully curated accessory sets, elegant packaging,
+              and premium festive gifting options made for memories.
+            </p>
+            <a class="button button-primary" href="#contact">Claim your offer</a>
+          </div>
+        </section>
+
+        <section class="limited-stock container">
+          <div class="section-heading">
+            <span class="eyebrow">Limited stock</span>
+            <h2>Only a few pieces left in this season’s most-loved edit.</h2>
+          </div>
+
+          <div class="limited-grid">
+            <article class="limited-card">
+              <span class="stock-tag">Only 6 left</span>
+              <img src=\"https://images.unsplash.com/photo-1631070735563-318db75e0f18?auto=format&fit=crop&w=900&q=80\" alt=\"Pearl earrings\" />
+              <div>
+                <h3>Pearl Drop Set</h3>
+                <p>Soft, luminous pearl details designed to elevate festive looks instantly.</p>
+              </div>
+            </article>
+
+            <article class="limited-card">
+              <span class="stock-tag">Only 4 left</span>
+              <img src=\"https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=80\" alt=\"Gold bracelet\" />
+              <div>
+                <h3>Golden Charm Bracelet</h3>
+                <p>A delicate layering staple with warm gold tones and graceful finishing.</p>
+              </div>
+            </article>
+
+            <article class="limited-card">
+              <span class="stock-tag">Only 8 left</span>
+              <img src=\"https://images.unsplash.com/photo-1571746282403-d688906d6a23?auto=format&fit=crop&w=900&q=80\" alt=\"Silk scarf\" />
+              <div>
+                <h3>Velvet Silk Wrap</h3>
+                <p>Premium texture, rich color, and an effortlessly elegant statement finish.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="custom" class="custom-banner container">
+          <div class="custom-content">
+            <span class="eyebrow">Bespoke styling</span>
+            <h2>Need something uniquely yours? We create custom accessories too.</h2>
+            <p>
+              From personalized jewelry to custom color combinations and gift-ready designs,
+              we create pieces that reflect your personality and story.
+            </p>
+            <a class="button button-primary" href="#contact">Request a custom order</a>
+          </div>
+        </section>
+
+        <section class="why-us container">
+          <div class="section-heading narrow">
+            <span class="eyebrow">Why SoumyaFinds</span>
+            <h2>Thoughtful pieces, premium finishes, and personal service.</h2>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <div class="icon">✓</div>
+              <h3>Curated quality</h3>
+              <p>Every product is selected for beauty, durability, and daily wearability.</p>
+            </article>
+            <article class="feature-card">
+              <div class="icon">✧</div>
+              <h3>Custom care</h3>
+              <p>We help craft pieces that feel personal, meaningful, and distinctly yours.</p>
+            </article>
+            <article class="feature-card">
+              <div class="icon">★</div>
+              <h3>Fast shipping</h3>
+              <p>Quick dispatch with careful packaging so your pieces arrive beautifully.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="reviews" class="testimonials container">
+          <div class="section-heading narrow">
+            <span class="eyebrow">Loved by customers</span>
+            <h2>Style stories customers keep coming back for.</h2>
+          </div>
+
+          <div class="testimonial-grid">
+            <article class="quote-card">
+              <p>“The quality is incredible and the packaging feels so premium. My custom order was even better than I imagined.”</p>
+              <h4>Riya S.</h4>
+            </article>
+            <article class="quote-card">
+              <p>“I ordered the scarf set and bag together — the entire look feels polished and elegant. Highly recommended.”</p>
+              <h4>Aarohi M.</h4>
+            </article>
+            <article class="quote-card">
+              <p>“SoumyaFinds truly understands style. The accessory designs are unique, beautiful, and easy to style.”</p>
+              <h4>Vanshika D.</h4>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer id="contact" class="footer container">
+        <div class="footer-card">
+          <div>
+            <span class="eyebrow">Let’s make it personal</span>
+            <h2>Find your next favorite accessory.</h2>
+          </div>
+          <div class="footer-actions">
+            <a class="button button-primary" href="mailto:soumya@soumyafinds.com">soumya@soumyafinds.com</a>
+            <a class="button button-secondary" href="tel:+919876543210">+91 98765 43210</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© <span id="year"></span> SoumyaFinds</p>
+          <div>
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">Custom orders</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <div class="cart-overlay" id="cartOverlay" aria-hidden="true"></div>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+      <div class="cart-header">
+        <h3>Your cart</h3>
+        <button class="cart-close" id="cartClose" type="button" aria-label="Close cart">×</button>
+      </div>
+      <div class="cart-body">
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-empty" id="cartEmpty">Your selections are empty. Add a few favorites to start your order.</div>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span>Total</span>
+          <span id="cartTotal">₹0</span>
+        </div>
+        <button class="checkout-btn" type="button">Checkout</button>
+      </div>
+    </aside>
+
+    <div class="chatbot" aria-live="polite">
+      <button class="chat-toggle" type="button">Ask Soumya</button>
+      <div class="chat-panel">
+        <div class="chat-header">
+          <strong>SoumyaFinds Assistant</strong>
+          <button class="chat-close" type="button" aria-label="Close chat">×</button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+          <div class="message bot">Hi! I can help with gifts, Rakhi offers, and limited stock pieces.</div>
+        </div>
+        <div class="quick-replies">
+          <button type="button" data-query="What is the Rakhi offer?">Rakhi offer</button>
+          <button type="button" data-query="Do you have limited stock items?">Limited stock</button>
+          <button type="button" data-query="Which accessory is best for gifting?">Gift ideas</button>
+        </div>
+        <div class="chat-input-row">
+          <input id="chatInput" type="text" placeholder="Type your question..." />
+          <button id="sendChat" type="button">Send</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
